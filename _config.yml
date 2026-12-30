@@ -1,0 +1,8 @@
+title: 每日全网独立产品雷达
+description: 每天 09:00 扫描公开网络的开源/商业独立产品：SEO/GEO、游戏、跨境电商辅助、全自动销售/增长、AI 内容流水线、微型 SaaS
+lang: zh-CN
+theme: jekyll-theme-cayman
+markdown: kramdown
+exclude:
+  - scripts
+  - README.md
